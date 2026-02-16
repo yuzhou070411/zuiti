@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>嘴替 - 对骂聊天工具</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>💬 嘴替</h1>
+      <p class="subtitle">输入对方说的话，AI帮你犀利反击！</p>
+    </header>
+
+    <div class="chat-area" id="chatArea">
+      <div class="welcome-message">
+        <p>👆 在下方输入框输入对方说的话</p>
+        <p>🎯 点击发送，获得犀利回复</p>
+      </div>
+    </div>
+
+    <div class="input-area">
+      <input 
+        type="text" 
+        id="messageInput" 
+        placeholder="对方对你说了什么？"
+        autocomplete="off"
+      >
+      <button id="sendBtn">发送</button>
+    </div>
+
+    <div class="tips">
+      <small>💡 提示：回复由AI生成，仅供娱乐，请勿当真</small>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
